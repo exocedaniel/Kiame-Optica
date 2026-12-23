@@ -1,2 +1,2 @@
-# Kiame-ptica
+# Kiame Óptica
 Meu segundo projeto Dev
