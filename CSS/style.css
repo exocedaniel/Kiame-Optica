@@ -1,0 +1,471 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+  color: var(--cor-grafite-texto);
+  background-color: var(--cor-cinza);
+}
+
+:root {
+  --cor-laranja: #f28a00;
+  --cor-branco: #ffffff;
+  --cor-azul: #159fc1;
+  --cor-grafite: #263238;
+  --cor-creme: #fff3e5;
+  --cor-laranja-escuro: #d96f00;
+  --cor-cinza: #fafafa;
+}
+
+/*CABEÇALHO*/
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 50px;
+  background-color: rgba(255, 255, 255, 0.75);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+/*DIV LOGO*/
+.logo {
+  display: flex;
+  font-size: 1.6rem;
+  gap: 5px;
+}
+
+/*Nome logotipo*/
+.fa-eye {
+  padding-right: 25px;
+  color: var(--cor-azul);
+}
+
+.kiame {
+  color: var(--cor-azul);
+}
+
+.optica {
+  color: var(--cor-laranja);
+}
+/*Fim Nome logotipo*/
+
+/*NAV BAR*/
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+  font-size: 1.4rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--cor-grafite);
+}
+
+a:hover {
+  color: var(--cor-laranja-escuro);
+}
+nav i {
+  color: var(--cor-grafite);
+  margin-right: 5px;
+}
+
+nav i:hover {
+  color: var(--cor-laranja-escuro);
+}
+
+/*FIM NAV BAR*/
+
+/*Secção Hero*/
+.hero {
+  display: flex;
+  background-color: var(--cor-laranja-escuro);
+  height: 55vh;
+  flex: 1;
+}
+
+.hero-text {
+  font-size: 1.6rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--cor-laranja-escuro);
+  color: var(--cor-branco);
+}
+/* Botão marcar consulta da Hero */
+.btn-consulta {
+  background-color: var(--cor-azul);
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 15px;
+  border: 1px solid #ccc;
+}
+.btn-consulta a {
+  text-decoration: none;
+  color: var(--cor-branco);
+}
+.btn-consulta:hover {
+  background-color: var(--cor-laranja);
+  cursor: pointer;
+  border-color: var(--cor-azul);
+}
+/*Div da imagem*/
+.hero-img {
+  overflow: hidden;
+  flex: 1;
+}
+
+/*A imagem*/
+.hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+/*Secção dos Serviços*/
+.servicosSection {
+  margin: 8px;
+  text-align: center;
+  padding: 100px 0px;
+}
+.servicoTitulo {
+  font-size: 2.5rem;
+}
+
+/*A Galeria dos cards*/
+.cardsContainer {
+  display: grid;
+  width: min(90%, 800px);
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-inline: auto;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+/*Cada Card da Galeria*/
+.card {
+  background-color: var(--cor-branco);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.12);
+  border-radius: 16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  transition:
+    filter 0.3s ease,
+    transform 0.3s ease;
+}
+
+/*Imagem do card*/
+.card img {
+  width: 90%;
+  height: 250px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 16px;
+  margin-bottom: 7px;
+}
+.card h3 {
+  font-size: 1.4rem;
+}
+.cardsContainer:hover .card:not(:hover) {
+  background-color: rgba(255, 255, 255, 0.75);
+  filter: blur(5px);
+}
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 1px 1px 10px var(--cor-azul);
+}
+
+/* Secção Sobre Nós */
+.sobre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url(../Imagens/instituicao.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 600px;
+  position: relative;
+}
+.sobre::before {
+  content: " ";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 1;
+}
+.sobre p {
+  text-align: justify;
+  color: var(--cor-branco);
+  font-size: 1.5rem;
+  max-width: 600px;
+  z-index: 1;
+}
+.sobre h2 {
+  color: var(--cor-laranja);
+  font-size: 2.5rem;
+  z-index: 1;
+  margin-bottom: 20px;
+}
+/* Secção dos Produtos */
+.produtosSection {
+  background-color: var(--cor-cinza);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 0px;
+}
+.produtos-titulo {
+  font-size: 2.5rem;
+  align-items: center;
+}
+/* Galeria dos produtos */
+.produtosContainer {
+  display: grid;
+  width: min(90%, 800px);
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-inline: auto;
+  gap: 15px;
+  margin-top: 40px;
+}
+/* Cada Produto da Galeria */
+.produto {
+  background-color: var(--cor-branco);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.12);
+  border-radius: 16px;
+  padding: 8px;
+  transition:
+    filter 0.3s ease,
+    transform 0.3s ease;
+}
+/* Imagem de cada produto */
+.produto img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 16px;
+}
+.produto:hover {
+  transform: scale(1.03);
+  box-shadow: 1px 1px 10px var(--cor-azul);
+}
+/* Secção do Formulário de Marcação */
+.marcacao {
+  background-color: var(--cor-creme);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 70px 0;
+  margin: 10px;
+  border-radius: 10px;
+}
+.marcacao h3 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+/* O formulário */
+.formulario {
+  background-color: var(--cor-branco);
+  width: min(90%, 500px);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 20px;
+  font-size: 1.3rem;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.12);
+  border-radius: 5px;
+}
+/* Cada label e seu input */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.campo input,
+.campo textarea,
+.campo select {
+  padding: 7px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+}
+.campo input,
+.campo textarea,
+.campo select:hover {
+  cursor: pointer;
+}
+/* Propriedade que faz o input da mensagem ocupar as duas colunas do formulário */
+.campo-completo {
+  grid-column: 1 / -1;
+}
+/* Botão Enviar do formulário */
+.btnEnviar {
+  background-color: var(--cor-laranja-escuro);
+  color: var(--cor-branco);
+  font-size: 1.5rem;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 20px;
+  width: 200px;
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: 100%;
+}
+.btnEnviar:hover {
+  background-color: var(--cor-azul);
+  cursor: pointer;
+}
+/* Secção da Localização e horários */
+.SectionLocalizacao {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px 0;
+}
+/* Container da Localização */
+.localizacaoContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+.localizacaoContainer h3 {
+  font-size: 2.5rem;
+  color: var(--cor-laranja);
+}
+.localizacaoContainer p {
+  font-size: 1.5rem;
+  color: var(--cor-azul);
+  margin-bottom: 20px;
+}
+/* Container dos horários */
+.horario{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.horario h3 {
+  font-size: 2.5rem;
+  color: var(--cor-laranja);
+  margin-bottom: 5px;
+}
+.horario p {
+  max-width: 300px;
+  color: var(--cor-azul);
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  text-align: justify;
+}
+/* Lista dos horários */
+.listaHorario{
+  min-width: 400px;
+  background-color: var(--cor-branco);
+  font-size: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+  border-radius: 20px;
+  
+}
+/* Cada item do horário */
+.itemHorario{
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+.span{
+  color: var(--cor-laranja-escuro);
+}
+.strong{
+  color: red;
+}
+hr{
+  border: 1px solid #ccc;
+  margin: 0px 40px;
+}
+/* Secção Rodapé */
+footer {
+  background-color: var(--cor-grafite);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 50px 0;
+  color: var(--cor-branco);
+}
+
+/* Container geral do rodapé */
+.footerContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.footerContainer h3 {
+  font-size: 2rem;
+  text-align: center;
+}
+.footerContainer h4 {
+  font-size: 1.5rem;
+}
+.footerContainer p {
+  font-size: 1.5rem;
+}
+.footerContainer i {
+  color: var(--cor-branco);
+}
+/* Container dos contactos */
+.contactos {
+  text-align: center;
+}
+/* Container das redes sociais */
+.redesSociais {
+  font-size: 1.5rem;
+  text-align: center;
+}
+.copyright {
+  font-size: 1.4rem;
+}
+/* Botão whatsapp fixo */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 50px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.1);
+  color: #159fc1;
+}

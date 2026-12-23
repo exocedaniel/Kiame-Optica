@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kiame Ópctica</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <script
+      src="https://kit.fontawesome.com/0634e2f2d3.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- Cabeçalho -->
+    <header>
+      <div class="logo">
+        <h3 class="kiame">
+          <a href="#inicio"><i class="fa-solid fa-eye"></i></a>KIAME
+        </h3>
+        <h3 class="optica">ÓPTICA</h3>
+      </div>
+
+      <nav>
+        <ul>
+          <li><i class="fa-solid fa-house"></i><a href="#inicio">Início</a></li>
+          <li><i class="fa-solid fa-info"></i><a href="#sobre">Sobre</a></li>
+          <li>
+            <i class="fa-solid fa-list-ul"></i><a href="#servicos">Serviços</a>
+          </li>
+          <li>
+            <a href="#produtos"><i class="fa-solid fa-glasses"></i>Produtos</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i
+            ><a href="#localizacao">Localização</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i><a href="#contactos">Contactos</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Corpo -->
+    <main>
+      <!-- Secção Hero -->
+      <section class="hero" id="inicio">
+        <div class="hero-text">
+          <h3>CUIDAMOS DA SUA SAÚDE OCULAR</h3>
+          <p>Enxergue o mundo com mais clareza.</p>
+
+          <button class="btn-consulta">
+            <a href="#marcar">Marcar Consulta</a>
+          </button>
+        </div>
+
+        <div class="hero-img">
+          <img src="Imagens/mulheroculos.jpg" alt="" />
+        </div>
+      </section>
+
+      <!-- Secção dos Serviços -->
+      <section class="servicosSection" id="servicos">
+        <h3 class="servicoTitulo">NOSSOS SERVIÇOS</h3>
+        <div class="cardsContainer">
+          <div class="card">
+            <img src="Imagens/oftamologia.jpg" alt="Oftamologia" />
+            <h3>Oftamologia</h3>
+          </div>
+          <div class="card">
+            <img src="Imagens/oculos.jpg" alt="oculos" />
+            <h3>Óculos de Grau</h3>
+          </div>
+          <div class="card">
+            <img src="Imagens/lente.jpg" alt="Lente de contacto" />
+            <h3>Lentes de Contacto</h3>
+          </div>
+          <div class="card">
+            <img src="Imagens/oculossol.jpg" alt="Oculos de sol" />
+            <h3>Óculos de Sol</h3>
+          </div>
+          <div class="card">
+            <img src="Imagens/produtos.jpg" alt="Produtos" />
+            <h3>Produtos e Acessórios</h3>
+          </div>
+        </div>
+      </section>
+      <!-- Secção Sobre Nós -->
+      <section class="sobre" id="sobre">
+        <h2>Quem Somos?</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam minus
+          itaque ad, id, possimus cumque quis exercitationem nam illum autem
+          dolor officiis facere adipisci ullam neque eveniet, deleniti error.
+          Voluptas. Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+          Laudantium fugiat adipisci pariatur mollitia laborum qui. Dolorem hic
+          officia, culpa maxime harum eaque, iste ex iusto corporis temporibus
+          tempore vero quisquam? Lorem ipsum dolor sit amet consectetur
+          adipisicing elit. Est, quo placeat eaque quidem sint itaque! Quae,
+          distinctio nihil iusto sit voluptate asperiores corporis consectetur
+          doloribus? Fugiat animi unde eos incidunt.
+        </p>
+      </section>
+      <!-- Secção dos Produtos -->
+      <section class="produtosSection" id="produtos">
+        <h3 class="produtos-titulo">Explore nossas armações</h3>
+        <div class="produtosContainer">
+          <div class="produto">
+            <img src="Imagens/oculos.jpg" alt="Produto" />
+          </div>
+          <div class="produto">
+            <img src="Imagens/produtos.jpg" alt="Produto" />
+          </div>
+          <div class="produto">
+            <img src="Imagens/oculos.jpg" alt="Produto" />
+          </div>
+          <div class="produto">
+            <img src="Imagens/produtos.jpg" alt="Produto" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Secção do Formulário de Marcação -->
+      <section class="marcacao" id="marcar">
+        <h3>Marque sua consulta</h3>
+        <form action="" class="formulario">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input
+              type="text"
+              name="nome"
+              id="nome"
+              placeholder="Digite o seu nome"
+            />
+          </div>
+          <div class="campo">
+            <label for="telefone">Contacto</label>
+            <input
+              type="tel"
+              name="telefone"
+              id="telefone"
+              placeholder="Digite o seu telefone"
+            />
+          </div>
+          <div class="campo">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Digite o seu e-mail"
+            />
+          </div>
+          <div class="campo">
+            <label for="marcar">Tipo de serviço</label>
+            <select name="marcar" id="">
+              <option value="" selected disabled>Escolha uma opção</option>
+              <option value="">Oftamologia</option>
+              <option value="">Graduação</option>
+              <option value="">Lentes de Contacto</option>
+            </select>
+          </div>
+          <div class="campo campo-completo">
+            <label for="mensagem">Mensagem</label>
+            <textarea name="mensagem" id="mensagem"></textarea>
+          </div>
+          <button class="btnEnviar" type="submit">Enviar</button>
+        </form>
+      </section>
+      <!-- Secção da Localização e Horário -->
+      <section class="SectionLocalizacao" id="localizacao">
+        <!-- Container da localização -->
+        <div class="localizacaoContainer">
+          <h3>Onde estamos?</h3>
+          <p>Visite-nos e cuide da sua visão.</p>
+          <div class="mapa">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d991.7468891221081!2d12.36630387604237!3d-6.132373583239043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a5c0db5ed4a1dbb%3A0x25861832598f8870!2sSoyo%20Municipal%20Hospital!5e0!3m2!1spt-PT!2sao!4v1797607789704!5m2!1spt-PT!2sao"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+        <!-- Container do Horário  -->
+        <div class="horario">
+          <h3>Nossos Horários</h3>
+          <p>
+            Estamos disponíveis para cuidar da sua visão. Consulte os nossos
+            horários de atendimento.
+          </p>
+          <div class="listaHorario">
+            <div class="itemHorario">
+              <span>Segunda-feira</span>
+              <strong>8h às 17h</strong>
+            </div>
+            <hr />
+            <div class="itemHorario">
+              <span>Terça-feira</span>
+              <strong>8h às 17h</strong>
+            </div>
+            <hr />
+            <div class="itemHorario">
+              <span>Quarta-feira</span>
+              <strong>8h às 17h</strong>
+            </div>
+            <hr />
+            <div class="itemHorario">
+              <span>Quinta-feira</span>
+              <strong>8h às 17h</strong>
+            </div>
+            <hr />
+            <div class="itemHorario">
+              <span>Sexta-feira</span>
+              <strong>8h às 17h</strong>
+            </div>
+            <hr />
+            <div class="itemHorario">
+              <span>Sábado</span>
+              <strong>8h às 12h</strong>
+            </div>
+            <hr />
+            <div class="itemHorario">
+              <strong class="strong">Domingos e Feriados</strong>
+              <strong class="strong">Encerrado</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Secção do Rodapé -->
+    <footer>
+      <!-- Botão whatsapp fixo -->
+      <a
+        href="https://wa.me/244948280223"
+        class="whatsapp-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar a KIAME ÓPTICA pelo WhatsApp"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+      <div class="footerContainer" id="contactos">
+        <h3>Kiame Óptica</h3>
+        <!-- Container dos contactos -->
+        <div class="contactos">
+          <h4>Contactos</h4>
+          <p>948-280-223</p>
+        </div>
+
+        <!-- Container das redes sociais -->
+        <div class="redesSociais">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-whatsapp"></i>
+          <i class="fa-brands fa-tiktok"></i>
+        </div>
+      </div>
+      <p class="copyright">
+        Exoce Daniel<i class="fa-regular fa-copyright"></i>Todos Direitos
+        Reservados
+      </p>
+    </footer>
+    <script src="./JS/script.js"></script>
+  </body>
+</html>
